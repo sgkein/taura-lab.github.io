@@ -51,6 +51,7 @@ Additionally, videos and documents used in past lab introductions can be accesse
 
 ### 2026
 
+- 2026 Oct. 27: A paper by Yuki Maeda, titled "GTaP: A GPU-Resident Fork-Join Task-Parallel System with a Pragma-Based Interface," has been accepted to [PPoPP 2027](https://ppopp27.sigplan.org).
 - 2026 May. 1: A paper written by Yoshihiro Izawa et al. during his undergraduate studies, titled "Steering at the Source: Style Modulation Heads for Robust Persona Control," has been accepted to [ICML2026](https://icml.cc/).
 - 2026 Mar. 25: Yoshihiro Izawa, an undergraduate student, received the Deen's Award for Research. Additionally, undergraduate students Yoshihiro Izawa, Yuri Takigawa, and Yuki Maeda were awarded the Outstanding Graduation Thesis Award.
 - 2026 Mar. 1: A paper by undergraduate student Yoshihiro Izawa, titled Steering at the Source: Style Modulation Heads for Robust Persona Control, has been accepted to an [ICLR 2026 workshop](https://representational-alignment.github.io/2026/).
