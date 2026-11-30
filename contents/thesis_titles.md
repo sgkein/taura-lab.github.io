@@ -8,6 +8,12 @@ nav_exclude: true
 
 # 最近の学位論文
 
+## 2026
+
+|学位|名前|題目|
+|---|---|:---|
+|修士|崔 書豪|NU-MatrixKAN：非一様グリッド上で効率的な Kolmogorov–Arnold Network <br> NU-MatrixKAN: Efficient Kolmogorov–Arnold Networks under Non-Uniform Grids|
+
 ## 2025
 
 |学位|名前|題目|

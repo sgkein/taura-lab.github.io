@@ -19,7 +19,6 @@ Each member's e-mail address is _account_ [at] eidos.ic.i.u-tokyo.ac.jp.
 |Doctoral Course Student|Haotian Gao|高 昊天|jimmygao|:cn:|
 |Doctoral Course Student|Zheng DONG|董 正|dong|:cn:|
 |Master Course Student|Kishin MATSUOKA|松岡 暉心|matsuoka|:jp:|
-|Master Course Student|Shuhao CUI|崔 書豪|tsui|:cn:|
 |Master Course Student|Junichiro TAKAHASHI|高橋 淳一郎|superhotdogcat|:jp:|
 |Master Course Student|Yuima TAKESHIMA|竹嶋 唯真|yuima|:jp:|
 |Master Course Student|Mitsuru HATANO|波多野 充|tano|:jp:|

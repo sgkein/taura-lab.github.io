@@ -8,6 +8,12 @@ nav_exclude: true
 
 # Taura Laboratory's Alumni
 
+## 2026 autumn
+
+||Name (Given FAMILY)|名前 (姓 名)|Account|Nationality|
+|---|---|---|---|---|
+|Master Course Student|Shuhao CUI|崔 書豪|tsui|:cn:|
+
 ## 2026 spring
 
 ||Name (Given FAMILY)|名前 (姓 名)|Account|Nationality|
