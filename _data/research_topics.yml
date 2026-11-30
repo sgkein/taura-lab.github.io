@@ -11,10 +11,10 @@ ongoing:
     tags: ["HPC", "GPU", "programming-language", "parallel"]
     researchers:
       - name: "Sosuke Hosokawa"
-  - title: "Analysis on Cerebras Wafer Scale Engine through Cross-entropy loss function"
-    title_ja: "LLM 向け AI アクセラレータ Cerebras における最適化手法の実証"
+  - title: "Performance optimization and static verification on Cerebras Wafer Scale Engine"
+    title_ja: "LLM 向け AI アクセラレータ Cerebras における性能最適化と静的検証"
     url: "/contents/research/cerebras_project"
-    tags: ["HPC", "AI-hardware", "performance-optimization"]
+    tags: ["HPC", "AI-hardware", "performance-optimization", "static-verification"]
     researchers:
       - name: "Yuri Takigawa"
   - title: "Memory Optimization and Performance Acceleration in CPU–GPU Co-Coupled Architecture"
