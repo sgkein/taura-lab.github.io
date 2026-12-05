@@ -1,0 +1,24 @@
+{%- comment -%}
+  Renders one research topic as a Markdown list item.
+  Usage:
+    {% include research_topic_item.html topic=topic title=topic.title_ja %}
+    {% include research_topic_item.html topic=topic title=topic.title url=topic.url_en %}
+{%- endcomment -%}
+{%- assign topic_url = include.url | default: include.topic.url -%}
+{%- if topic_url -%}
+- [{{ include.title }}]({{ topic_url }})
+{%- else -%}
+- {{ include.title }}
+{%- endif -%}
+{%- if include.topic.researchers %}
+  {%- assign author_names = include.topic.researchers | map: "name" | join: ", " %}
+  <span class="research-authors">by {{ author_names }}</span>
+{%- endif %}
+{%- if include.topic.tags %}
+  <br>
+  <span class="tags-container">
+    {%- for tag in include.topic.tags -%}
+      <span class="research-tag">#{{ tag }}</span>
+    {%- endfor -%}
+  </span>
+{%- endif %}
