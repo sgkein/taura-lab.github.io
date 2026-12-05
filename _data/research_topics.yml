@@ -5,12 +5,6 @@ ongoing:
     tags: ["HPC", "GPU", "parallel-computing", "programming-systems", "scheduling"]
     researchers:
       - name: "Yuki Maeda"
-  - title: "Flexible and Efficient GPU-ready PGAS Runtime System"
-    title_ja: "効率的で高生産性な GPU 向け PGAS ランタイム"
-    url: "/contents/research/gpu_pgas_runtime"
-    tags: ["HPC", "GPU", "parallel-computing", "distributed-computing", "programming-systems"]
-    researchers:
-      - name: "Sosuke Hosokawa"
   - title: "Performance optimization and static verification on Cerebras Wafer Scale Engine"
     title_ja: "LLM 向け AI アクセラレータ Cerebras における性能最適化と静的検証"
     url: "/contents/research/cerebras_project"
@@ -23,12 +17,6 @@ ongoing:
     tags: ["HPC", "GPU", "memory-management", "PyTorch"]
     researchers:
       - name: "Junichiro Takahashi"
-  - title: "Mechanistic Interpretability"
-    title_ja: "機械論的解釈可能性"
-    url: "/contents/research/mechanistic_interpretability"
-    tags: ["ML", "LLM", "interpretability"]
-    researchers: 
-      - name: "Yoshihiro Izawa"
   - title: "Next POI prediction"
     title_ja: "次訪問 POI 予測"
     url: "/contents/research/next_POI_prediction"
@@ -47,66 +35,84 @@ ongoing:
     tags: ["ML", "interpretability", "performance-analysis"]
     researchers:
       - name: "Shuhao Cui"
-  - title: "Differential Privacy"
-    title_ja: "差分プライバシー"
-    url: "/contents/research/differential_privacy"
-    tags: ["ML", "privacy", "programming-systems"]
-    researchers:
-      - name: "Naoto Goto"
 
 past:
-  - title: "MassiveThreads: Super Lightweight Thread Library"
-    title_ja: "MassiveThreads：超軽量スレッドライブラリ"
-    url: "/contents/research/massivethreads"
-    url_en: "/en/contents/research/massivethreads"
-    tags: ["HPC", "parallel-computing", "programming-systems", "threading"]
-  - title: "High-Performance Task-Parallel Scheduler"
-    title_ja: "高性能なタスク並列スケジューラ"
-    url: "/contents/research/高性能なタスク並列スケジューラ"
-    tags: ["HPC", "parallel-computing", "scheduling"]
-  - title: "Distributed Shared Memory"
-    title_ja: "分散共有メモリ"
-    url: "/contents/research/分散共有メモリ"
-    tags: ["HPC", "distributed-computing", "programming-systems", "memory-management"]
-  - title: "Performance Analysis Tools"
-    title_ja: "性能解析ツール"
-    url: "/contents/research/performanceanalysistools"
-    tags: ["HPC", "performance-analysis"]
-  - title: "MPI+ULT"
-    title_ja: "MPI とユーザーレベルスレッド"
-    url: "/contents/research/mpi_ult"
-    tags: ["HPC", "parallel-computing", "distributed-computing", "programming-systems", "threading"]
-  - title: "Lightweight Threading Library and OpenMP Runtime System"
-    title_ja: "軽量スレッドライブラリと OpenMP ランタイムシステム"
-    url: "/contents/research/lightweight_threading_library_and_openmp_runtime_system"
-    tags: ["HPC", "parallel-computing", "programming-systems", "threading"]
-  - title: "GXP: Parallel Shell/Scripting Tool"
-    title_ja: "GXP：並列シェル・スクリプティング環境"
-    url: "/contents/research/gxp"
-    url_en: "/en/contents/research/gxp"
-    tags: ["parallel-computing", "distributed-computing", "programming-systems"]
-  - title: "Ad Hoc Parallel Processing System for Large-Scale Text Data"
-    title_ja: "大規模な文字列データ向けのアドホックな並列処理系"
-    url: "/contents/research/大規模な文字列データ向けのアドホックな並列処理系"
-    tags: ["parallel-computing", "programming-systems", "data-processing", "parsing"]
-  - title: "CFG Parsing"
-    title_ja: "CFG 構文解析"
-    url: "/contents/research/cfg構文解析"
-    tags: ["programming-languages", "parsing", "data-processing"]
-  - title: "ParaLite: Parallel Database"
-    title_ja: "ParaLite：並列データベース"
-    url: "/contents/research/paralite"
-    url_en: "/en/contents/research/paralite"
-    tags: ["parallel-computing", "distributed-computing", "database", "data-processing", "programming-systems"]
-  - title: "Analysis of Large Mini-Batch Training of Neural Networks"
-    title_ja: "ニューラルネットワークの大規模ミニバッチ学習の解析"
-    url: "/contents/research/analysis_of_large_mini-batch_training_of_neural_networks"
-    tags: ["ML", "parallel-computing"]
-  - title: "Performance Analysis of Deep Learning Frameworks"
-    title_ja: "深層学習フレームワークの性能解析"
-    url: "/contents/research/深層学習フレームワークの性能解析"
-    tags: ["ML", "HPC", "programming-systems", "performance-analysis"]
-  - title: "Expanding Memory Space with Next-Generation SSDs via VMM"
-    title_ja: "次世代 SSD による VMM を用いたメモリ空間の拡張"
-    url: "/contents/research/次世代ssdによるvmmを用いたメモリ空間の拡張"
-    tags: ["OS", "memory-management", "storage"]
+  - section: "2025"
+    section_ja: "2025"
+    topics:
+      - title: "Flexible and Efficient GPU-ready PGAS Runtime System"
+        title_ja: "効率的で高生産性な GPU 向け PGAS ランタイム"
+        url: "/contents/research/gpu_pgas_runtime"
+        tags: ["HPC", "GPU", "parallel-computing", "distributed-computing", "programming-systems"]
+        researchers:
+          - name: "Sosuke Hosokawa"
+      - title: "Mechanistic Interpretability"
+        title_ja: "機械論的解釈可能性"
+        url: "/contents/research/mechanistic_interpretability"
+        tags: ["ML", "LLM", "interpretability"]
+        researchers: 
+          - name: "Yoshihiro Izawa"
+      - title: "Differential Privacy"
+        title_ja: "差分プライバシー"
+        url: "/contents/research/differential_privacy"
+        tags: ["ML", "privacy", "programming-systems"]
+        researchers:
+          - name: "Naoto Goto"
+  - section: "Earlier topics"
+    section_ja: "それより前のトピック"
+    topics:
+      - title: "MassiveThreads: Super Lightweight Thread Library"
+        title_ja: "MassiveThreads：超軽量スレッドライブラリ"
+        url: "/contents/research/massivethreads"
+        url_en: "/en/contents/research/massivethreads"
+        tags: ["HPC", "parallel-computing", "programming-systems", "threading"]
+      - title: "High-Performance Task-Parallel Scheduler"
+        title_ja: "高性能なタスク並列スケジューラ"
+        url: "/contents/research/高性能なタスク並列スケジューラ"
+        tags: ["HPC", "parallel-computing", "scheduling"]
+      - title: "Distributed Shared Memory"
+        title_ja: "分散共有メモリ"
+        url: "/contents/research/分散共有メモリ"
+        tags: ["HPC", "distributed-computing", "programming-systems", "memory-management"]
+      - title: "Performance Analysis Tools"
+        title_ja: "性能解析ツール"
+        url: "/contents/research/performanceanalysistools"
+        tags: ["HPC", "performance-analysis"]
+      - title: "MPI+ULT"
+        title_ja: "MPI とユーザーレベルスレッド"
+        url: "/contents/research/mpi_ult"
+        tags: ["HPC", "parallel-computing", "distributed-computing", "programming-systems", "threading"]
+      - title: "Lightweight Threading Library and OpenMP Runtime System"
+        title_ja: "軽量スレッドライブラリと OpenMP ランタイムシステム"
+        url: "/contents/research/lightweight_threading_library_and_openmp_runtime_system"
+        tags: ["HPC", "parallel-computing", "programming-systems", "threading"]
+      - title: "GXP: Parallel Shell/Scripting Tool"
+        title_ja: "GXP：並列シェル・スクリプティング環境"
+        url: "/contents/research/gxp"
+        url_en: "/en/contents/research/gxp"
+        tags: ["parallel-computing", "distributed-computing", "programming-systems"]
+      - title: "Ad Hoc Parallel Processing System for Large-Scale Text Data"
+        title_ja: "大規模な文字列データ向けのアドホックな並列処理系"
+        url: "/contents/research/大規模な文字列データ向けのアドホックな並列処理系"
+        tags: ["parallel-computing", "programming-systems", "data-processing", "parsing"]
+      - title: "CFG Parsing"
+        title_ja: "CFG 構文解析"
+        url: "/contents/research/cfg構文解析"
+        tags: ["programming-languages", "parsing", "data-processing"]
+      - title: "ParaLite: Parallel Database"
+        title_ja: "ParaLite：並列データベース"
+        url: "/contents/research/paralite"
+        url_en: "/en/contents/research/paralite"
+        tags: ["parallel-computing", "distributed-computing", "database", "data-processing", "programming-systems"]
+      - title: "Analysis of Large Mini-Batch Training of Neural Networks"
+        title_ja: "ニューラルネットワークの大規模ミニバッチ学習の解析"
+        url: "/contents/research/analysis_of_large_mini-batch_training_of_neural_networks"
+        tags: ["ML", "parallel-computing"]
+      - title: "Performance Analysis of Deep Learning Frameworks"
+        title_ja: "深層学習フレームワークの性能解析"
+        url: "/contents/research/深層学習フレームワークの性能解析"
+        tags: ["ML", "HPC", "programming-systems", "performance-analysis"]
+      - title: "Expanding Memory Space with Next-Generation SSDs via VMM"
+        title_ja: "次世代 SSD による VMM を用いたメモリ空間の拡張"
+        url: "/contents/research/次世代ssdによるvmmを用いたメモリ空間の拡張"
+        tags: ["OS", "memory-management", "storage"]

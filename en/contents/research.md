@@ -18,6 +18,10 @@ You can see recent thesis titles [here](/en/contents/thesis_titles).
 
 ## Past topics
 
-{% for topic in site.data.research_topics.past %}
+{% for group in site.data.research_topics.past %}
+### {{ group.section }}
+
+{% for topic in group.topics %}
 {% include research_topic_item.html topic=topic title=topic.title url=topic.url_en %}
+{% endfor %}
 {% endfor %}

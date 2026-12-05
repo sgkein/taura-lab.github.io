@@ -18,6 +18,10 @@ nav_order: 3
   
 ## 過去のトピック
 
-{% for topic in site.data.research_topics.past %}
+{% for group in site.data.research_topics.past %}
+### {{ group.section_ja }}
+
+{% for topic in group.topics %}
 {% include research_topic_item.html topic=topic title=topic.title_ja %}
+{% endfor %}
 {% endfor %}
