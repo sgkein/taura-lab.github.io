@@ -1,72 +1,147 @@
 ongoing:
-  - title: "Task parallelism on GPU"
+  - title: "Task-Parallel Programming Systems for GPUs"
     title_ja: "GPU におけるタスク並列処理系"
+    summary: "Making irregular, dependent tasks run efficiently on GPUs through flexible task scheduling and runtime design."
+    summary_ja: "依存関係のある不規則なタスクを GPU 上で効率よく実行するために、柔軟なスケジューリングと処理系の設計に取り組んでいます。"
     url: "/contents/research/gpu_task_parallelism"
-    tags: ["HPC", "GPU", "parallelism", "performance-optimization"]
+    tags: ["HPC", "GPU", "parallel-computing", "programming-systems", "scheduling"]
     researchers:
       - name: "Yuki Maeda"
-  - title: "Flexible and Efficient GPU-ready PGAS Runtime System"
-    title_ja: "効率的で高生産性な GPU 向け PGAS ランタイム"
-    url: "/contents/research/gpu_pgas_runtime"
-    tags: ["HPC", "GPU", "programming-language", "parallel"]
-    researchers:
-      - name: "Sosuke Hosokawa"
+        name_ja: "前田 優希"
   - title: "Performance optimization and static verification on Cerebras Wafer Scale Engine"
     title_ja: "LLM 向け AI アクセラレータ Cerebras における性能最適化と静的検証"
+    summary: "Developing optimization tools for computation layouts and communication on the Cerebras WSE, while working toward static program verification."
+    summary_ja: "Cerebras WSE の計算配置と通信スケジュールを最適化し、プログラムの静的検証も視野に入れた開発基盤を研究しています。"
     url: "/contents/research/cerebras_project"
-    tags: ["HPC", "AI-hardware", "performance-optimization", "static-verification"]
+    tags: ["HPC", "LLM", "AI-accelerator", "static-verification"]
     researchers:
       - name: "Yuri Takigawa"
+        name_ja: "瀧川 雄理"
   - title: "Memory Optimization and Performance Acceleration in CPU–GPU Co-Coupled Architecture"
     title_ja: "CPU-GPU 統合アーキテクチャにおけるメモリ効率化と高速化"
+    summary: "Investigating data placement and memory management on tightly coupled CPU–GPU systems to use large memory spaces efficiently."
+    summary_ja: "CPU と GPU が共有する大容量メモリを効率よく使うために、データ配置とメモリ管理を工夫し、性能を検証しています。"
     url: "/contents/research/co_coupled_hardware"
-    tags: ["HPC", "GPU", "memory-management", "Pytorch"]
+    tags: ["HPC", "GPU", "memory-management", "PyTorch"]
     researchers:
       - name: "Junichiro Takahashi"
-  - title: "Mechanistic Interpretability"
-    title_ja: "機械論的解釈可能性"
-    url: "/contents/research/mechanistic_interpretability"
-    tags: ["deep-learning", "interpretability"]
-    researchers: 
-      - name: "Yoshihiro Izawa"
+        name_ja: "高橋 淳一郎"
   - title: "Next POI prediction"
     title_ja: "次訪問 POI 予測"
+    summary: "Predicting where people will go next from their visit histories, using graph models and LLMs while exploring privacy-preserving learning."
+    summary_ja: "訪問履歴から次に向かう場所を予測します。グラフモデルや LLM を活用し、移動履歴のプライバシーを守る学習手法も探っています。"
     url: "/contents/research/next_POI_prediction"
-    tags: ["ML", "spatial-temporal", "data-mining"]
+    tags: ["ML", "spatiotemporal", "data-mining"]
     researchers:
       - name: "Xiaohang Xu"
+        name_ja: "徐 小航"
   - title: "Time-series forecasting"
     title_ja: "時系列予測"
+    summary: "Learning temporal and spatial patterns to forecast traffic and other signals, and building time series foundation models that work across domains."
+    summary_ja: "時間と空間にまたがるパターンを学習し、交通などの変化を予測します。多様な分野で使える時系列基盤モデルにも取り組んでいます。"
     url: "/contents/research/time-series-forecasting"
-    tags: ["ML", "spatial-temporal", "data-mining"]
+    tags: ["ML", "spatiotemporal", "data-mining"]
     researchers:
-      - name: "Haotian Gao and Zheng Dong"
+      - name: "Haotian Gao"
+        name_ja: "高 昊天"
+      - name: "Zheng Dong"
+        name_ja: "董 正"
   - title: "Performance analysis and acceleration methods for Kolmogorov–Arnold Networks"
     title_ja: "Kolmogorov–Arnold ネットワークの性能解析と高速化手法"
+    summary: "Analyzing the efficiency and interpretability of Kolmogorov–Arnold networks to explore their use with limited computing resources."
+    summary_ja: "Kolmogorov–Arnold ネットワークの計算効率と解釈可能性を分析し、限られた計算資源での活用を目指しています。"
     url: "/contents/research/performance_analysis_and_acceleration_methods_for_KAN"
-    tags: ["deep-learning", "interpretability", "performance-optimization"]
+    tags: ["ML", "interpretability", "performance-analysis"]
     researchers:
       - name: "Shuhao Cui"
-  - title: "Differential Privacy"
-    title_ja: "差分プライバシー"
-    url: "/contents/research/differential_privacy"
-    tags: ["ML", "privacy", "programming-language"]
-    researchers:
-      - name: "Naoto Goto"
+        name_ja: "崔 書豪"
 
 past:
-  - title: "MassiveThreads: Super Lightweight Thread Library"
-    url: "/contents/research/massivethreads"
-    tags: ["HPC", "threading", "parallel"]
-  - title: "高性能なタスク並列スケジューラ"
-    url: "/contents/research/高性能なタスク並列スケジューラ"
-    tags: ["HPC", "scheduling", "parallel"]
-  - title: "分散共有メモリ"
-    url: "/contents/research/分散共有メモリ"
-    tags: ["HPC", "distributed", "memory"]
-  - title: "大規模な文字列データ向けのアドホックな並列処理系"
-    url: "/contents/research/大規模な文字列データ向けのアドホックな並列処理系"
-    tags: ["HPC", "text-processing", "parallel"]
-  - title: "Analysis of Large Mini-Batch Training of Neural Networks"
-    url: "/contents/research/analysis_of_large_mini-batch_training_of_neural_networks"
-    tags: ["ML", "deep-learning", "optimization"]
+  - section: "2025"
+    section_ja: "2025"
+    topics:
+      - title: "Flexible and Efficient GPU-ready PGAS Runtime System"
+        title_ja: "効率的で高生産性な GPU 向け PGAS ランタイム"
+        summary: "Combining Chapel and NVSHMEM to make multi-GPU communication and data sharing easier to express while retaining high performance."
+        summary_ja: "Chapel と NVSHMEM を組み合わせ、複数 GPU 間の通信とデータ共有を簡潔に記述できる PGAS 処理系を研究し、生産性と実行性能の両立を目指します。"
+        url: "/contents/research/gpu_pgas_runtime"
+        tags: ["HPC", "GPU", "parallel-computing", "distributed-computing", "programming-systems"]
+        researchers:
+          - name: "Sosuke Hosokawa"
+            name_ja: "細川 颯介"
+      - title: "Mechanistic Interpretability"
+        title_ja: "機械論的解釈可能性"
+        summary: "Exploring ways to steer LLM response styles by analyzing and intervening in their internal representations during inference."
+        summary_ja: "LLM の内部表現を分析し、推論時に介入することで応答のスタイルを制御する手法を研究しています。"
+        url: "/contents/research/mechanistic_interpretability"
+        tags: ["ML", "LLM", "interpretability"]
+        researchers:
+          - name: "Yoshihiro Izawa"
+            name_ja: "井澤 慶広"
+      - title: "Differential Privacy"
+        title_ja: "差分プライバシー"
+        summary: "Studying programming systems that estimate privacy loss under differential privacy, alongside methods for protecting machine learning model parameters."
+        summary_ja: "差分プライバシーにおけるプライバシー損失を推定する言語処理系や、機械学習モデルのパラメータを保護する手法を研究しています。"
+        url: "/contents/research/differential_privacy"
+        tags: ["ML", "privacy", "programming-systems"]
+        researchers:
+          - name: "Naoto Goto"
+            name_ja: "後藤 直人"
+  - section: "Earlier topics"
+    section_ja: "それより前のトピック"
+    topics:
+      - title: "MassiveThreads: Super Lightweight Thread Library"
+        title_ja: "MassiveThreads：超軽量スレッドライブラリ"
+        url: "/contents/research/massivethreads"
+        url_en: "/en/contents/research/massivethreads"
+        tags: ["HPC", "parallel-computing", "programming-systems", "threading"]
+      - title: "High-Performance Task-Parallel Scheduler"
+        title_ja: "高性能なタスク並列スケジューラ"
+        url: "/contents/research/高性能なタスク並列スケジューラ"
+        tags: ["HPC", "parallel-computing", "scheduling"]
+      - title: "Distributed Shared Memory"
+        title_ja: "分散共有メモリ"
+        url: "/contents/research/分散共有メモリ"
+        tags: ["HPC", "distributed-computing", "programming-systems", "memory-management"]
+      - title: "Performance Analysis Tools"
+        title_ja: "性能解析ツール"
+        url: "/contents/research/performanceanalysistools"
+        tags: ["HPC", "performance-analysis"]
+      - title: "MPI+ULT"
+        title_ja: "MPI とユーザーレベルスレッド"
+        url: "/contents/research/mpi_ult"
+        tags: ["HPC", "parallel-computing", "distributed-computing", "programming-systems", "threading"]
+      - title: "Lightweight Threading Library and OpenMP Runtime System"
+        title_ja: "軽量スレッドライブラリと OpenMP ランタイムシステム"
+        url: "/contents/research/lightweight_threading_library_and_openmp_runtime_system"
+        tags: ["HPC", "parallel-computing", "programming-systems", "threading"]
+      - title: "GXP: Parallel Shell/Scripting Tool"
+        title_ja: "GXP：並列シェル・スクリプティング環境"
+        url: "/contents/research/gxp"
+        url_en: "/en/contents/research/gxp"
+        tags: ["parallel-computing", "distributed-computing", "programming-systems"]
+      - title: "Ad Hoc Parallel Processing System for Large-Scale Text Data"
+        title_ja: "大規模な文字列データ向けのアドホックな並列処理系"
+        url: "/contents/research/大規模な文字列データ向けのアドホックな並列処理系"
+        tags: ["parallel-computing", "programming-systems", "data-processing", "parsing"]
+      - title: "CFG Parsing"
+        title_ja: "CFG 構文解析"
+        url: "/contents/research/cfg構文解析"
+        tags: ["programming-languages", "parsing", "data-processing"]
+      - title: "ParaLite: Parallel Database"
+        title_ja: "ParaLite：並列データベース"
+        url: "/contents/research/paralite"
+        url_en: "/en/contents/research/paralite"
+        tags: ["parallel-computing", "distributed-computing", "database", "data-processing", "programming-systems"]
+      - title: "Analysis of Large Mini-Batch Training of Neural Networks"
+        title_ja: "ニューラルネットワークの大規模ミニバッチ学習の解析"
+        url: "/contents/research/analysis_of_large_mini-batch_training_of_neural_networks"
+        tags: ["ML", "parallel-computing"]
+      - title: "Performance Analysis of Deep Learning Frameworks"
+        title_ja: "深層学習フレームワークの性能解析"
+        url: "/contents/research/深層学習フレームワークの性能解析"
+        tags: ["ML", "HPC", "programming-systems", "performance-analysis"]
+      - title: "Expanding Memory Space with Next-Generation SSDs via VMM"
+        title_ja: "次世代 SSD による VMM を用いたメモリ空間の拡張"
+        url: "/contents/research/次世代ssdによるvmmを用いたメモリ空間の拡張"
+        tags: ["OS", "memory-management", "storage"]

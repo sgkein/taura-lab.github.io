@@ -1,0 +1,44 @@
+{%- if include.lang == 'ja' -%}
+  {%- assign ongoing_label = '進行中のトピック' -%}
+  {%- assign past_label = '過去のトピック' -%}
+  {%- assign thesis_url = '/contents/thesis_titles' -%}
+{%- else -%}
+  {%- assign ongoing_label = 'On-going topics' -%}
+  {%- assign past_label = 'Past topics' -%}
+  {%- assign thesis_url = '/en/contents/thesis_titles' -%}
+{%- endif -%}
+<div class="research-overview" lang="{{ include.lang }}">
+  <p class="research-intro">
+    {% if include.lang == 'ja' %}
+    最近の学位論文の題名一覧は<a href="{{ thesis_url | relative_url }}">こちら</a>を見てください.
+    {% else %}
+    You can see recent thesis titles <a href="{{ thesis_url | relative_url }}">here</a>.
+    {% endif %}
+  </p>
+  <section class="research-ongoing" aria-labelledby="{{ ongoing_label | slugify }}">
+    <div class="research-section-heading">
+      <h2 id="{{ ongoing_label | slugify }}">{{ ongoing_label }}</h2>
+    </div>
+    <ul class="research-topic-list" role="list">
+      {% for topic in site.data.research_topics.ongoing %}
+      {% include research_topic_item.html topic=topic lang=include.lang %}
+      {% endfor %}
+    </ul>
+  </section>
+  <section class="research-archive" aria-labelledby="{{ past_label | slugify }}">
+    <div class="research-section-heading">
+      <h2 id="{{ past_label | slugify }}">{{ past_label }}</h2>
+    </div>
+    {% for group in site.data.research_topics.past %}
+    {% if include.lang == 'ja' %}{% assign group_label = group.section_ja %}{% else %}{% assign group_label = group.section %}{% endif %}
+    <div class="research-archive-group">
+      <h3 id="{{ group_label | slugify }}" class="research-archive-year">{{ group_label | escape }}</h3>
+      <ul class="research-topic-list" role="list">
+        {% for topic in group.topics %}
+        {% include research_topic_item.html topic=topic lang=include.lang %}
+        {% endfor %}
+      </ul>
+    </div>
+    {% endfor %}
+  </section>
+</div>

@@ -1,0 +1,39 @@
+{%- comment -%}
+  Shared list item for ongoing and past topics, with an optional summary.
+  Pass topic=topic and lang="ja" or lang="en".
+{%- endcomment -%}
+{%- assign topic = include.topic -%}
+{%- assign topic_url = topic.url -%}
+{%- if include.lang == 'ja' -%}
+  {%- assign topic_title = topic.title_ja | default: topic.title -%}
+  {%- assign topic_summary = topic.summary_ja | default: topic.summary -%}
+{%- else -%}
+  {%- assign topic_title = topic.title -%}
+  {%- assign topic_summary = topic.summary -%}
+  {%- assign topic_url = topic.url_en | default: topic.url -%}
+{%- endif -%}
+<li class="research-topic" id="research-{{ topic.url | default: topic.title | slugify }}" data-tags="{{ topic.tags | jsonify | escape }}">
+  <div class="research-topic-title">
+    {% if topic_url %}<a href="{{ topic_url | relative_url | escape }}">{{ topic_title | escape }}</a>{% else %}{{ topic_title | escape }}{% endif %}
+  </div>
+  {% if topic_summary %}<p class="research-summary">{{ topic_summary | escape }}</p>{% endif %}
+  <div class="research-topic-meta">
+    {% if topic.researchers %}
+    <p class="research-authors">
+      {%- for r in topic.researchers -%}
+        {%- if include.lang == 'ja' -%}
+          {{ r.name_ja | default: r.name | escape }}
+        {%- else -%}
+          {{ r.name | escape }}
+        {%- endif -%}
+        {%- unless forloop.last %}, {% endunless -%}
+      {%- endfor -%}
+    </p>
+    {% endif %}
+    {% if topic.tags.size > 0 %}
+    <div class="tags-container">
+      {% for tag in topic.tags %}<span class="research-tag" data-research-tag="{{ tag | escape }}">{{ tag | escape }}</span>{% endfor %}
+    </div>
+    {% endif %}
+  </div>
+</li>
